@@ -14,6 +14,16 @@ nav{display:flex;gap:8px;margin-bottom:22px;background:#0b1320;border:1px solid 
 .hero{margin:10px 0 22px}.eyebrow{font-size:11px;color:var(--green);letter-spacing:.2em;font-weight:800}.hero h2{font-size:clamp(26px,4vw,38px);line-height:1.12;margin:7px 0}.hero p{color:var(--muted);margin:0;max-width:700px}
 .grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:18px}.card{background:linear-gradient(160deg,#111d2e,#0c1421);border:1px solid var(--line);border-radius:var(--radius);padding:20px;min-width:0;box-shadow:0 12px 35px #0003}.card h3{font-size:15px;margin:0 0 14px}.drop{border:1.5px dashed #3b5875;background:#0a1524;border-radius:15px;padding:30px 16px;text-align:center;transition:.2s}.drop.drag{border-color:var(--green);background:#102b2a}.drop .glyph{font-size:30px;color:var(--green)}.drop strong{display:block;margin:6px 0}.muted{color:var(--muted);font-size:13px}.btn{border:1px solid #334a66;background:#1a2a40;color:var(--text);padding:10px 14px;border-radius:11px;font-weight:700}.btn:hover{filter:brightness(1.15)}.btn.primary{background:linear-gradient(100deg,#13a979,#087d78);border-color:#28c99a;color:#031710}.btn.blue{background:#17365c;border-color:#315f91}.btn.ghost{background:transparent}.btn.danger{color:#ff9aaa;border-color:#673747;background:#261522}.btn:disabled{opacity:.42;cursor:not-allowed}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.field{margin-top:16px}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:7px}.input{width:100%;background:#080f1a;border:1px solid #2b3c53;color:var(--text);border-radius:10px;padding:12px;outline:none}.input:focus{border-color:#43c99a;box-shadow:0 0 0 3px #43c99a18}.auth-options{display:grid;grid-template-columns:1fr 1fr;gap:10px}.auth-box{border:1px solid var(--line);background:#0a1422;border-radius:13px;padding:13px}.auth-box h4{margin:0 0 8px;font-size:13px}.auth-box p{margin:0 0 10px;color:var(--muted);font-size:12px}.list{display:grid;gap:9px;margin-top:14px}.file{display:flex;align-items:center;gap:12px;border:1px solid var(--line);background:#0a1421;border-radius:13px;padding:11px;min-width:0}.file-icon{width:42px;height:42px;border-radius:11px;background:#17283c;display:grid;place-items:center;color:#9dc5ff;font-size:20px;flex:none}.file-icon.shield{background:#10352e;color:var(--green)}.file-main{min-width:0;flex:1}.file-name{font-weight:700;overflow-wrap:anywhere}.file-meta{font-size:11px;color:var(--muted)}.file-actions{display:flex;gap:6px;flex-wrap:wrap}.file-actions .btn{padding:7px 9px;font-size:12px}.empty{border:1px dashed #293b52;border-radius:13px;padding:22px;text-align:center;color:var(--muted);font-size:13px}.full{width:100%;margin-top:16px;padding:13px}.note{font-size:12px;color:var(--muted);line-height:1.6;margin-top:12px}.progress{height:6px;background:#1b2b40;border-radius:9px;overflow:hidden;margin-top:12px;display:none}.progress>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#15aa7a,#6ae7b8);transition:width .2s}.log{margin-top:12px;color:var(--muted);font-size:12px;min-height:18px;overflow-wrap:anywhere}.security{display:grid;gap:10px}.security-item{display:flex;gap:11px;align-items:flex-start;padding:12px;border:1px solid var(--line);border-radius:12px;background:#0a1421}.security-item b{display:block;font-size:13px}.security-item span{display:block;color:var(--muted);font-size:12px}.pill{font-size:10px;color:var(--green);border:1px solid #276c57;padding:3px 7px;border-radius:999px;white-space:nowrap}.hidden{display:none!important}.notice{border:1px solid #725c2b;background:#2a2415;color:#f4d994;padding:12px;border-radius:12px;font-size:12px;margin:0 0 18px}.notice.red{border-color:#743849;background:#2a1720;color:#ffb3c0}.notice.green{border-color:#276c57;background:#10271f;color:#a8f2d4}.preview{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:12px;background:#08111d}.preview img,.preview video{max-width:100%;max-height:300px;border-radius:8px}.preview iframe{width:100%;height:380px;border:0;background:white;border-radius:8px}
 footer{margin-top:24px;color:#71839c;font-size:11px;text-align:center}
+
+.work-controls,.file-panel{min-width:0}
+.file-panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.file-panel-head h3{margin:0;font-size:14px}
+.file-list-scroll{max-height:470px;overflow:auto;overscroll-behavior:contain;padding-right:3px}
+.file-list-scroll .list{margin-top:0}
+.file-panel .file{background:#0d1928}
+.file-panel-footer{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.file-panel-footer .btn{width:100%}
+@media(max-width:780px){.file-list-scroll{max-height:320px}}
 @media(max-width:780px){.grid{grid-template-columns:1fr}.shell{padding:18px 13px 44px}.card{padding:16px}.auth-options{grid-template-columns:1fr}.status{display:none}.file{align-items:flex-start}.file-actions{flex-direction:column}.file-actions .btn{white-space:nowrap}}
 </style>
 </head>
@@ -29,28 +39,22 @@ footer{margin-top:24px;color:#71839c;font-size:11px;text-align:center}
  <div class="hero"><div class="eyebrow">ENCRYPTION DASHBOARD</div><h2>ファイルを保護する。</h2><p>ファイルは端末内で処理されます。暗号化後、独自形式の .svault ファイルとして保存できます。</p></div>
  <div class="notice red" id="cryptoNotice">PQCライブラリを読み込み中です。暗号化機能は準備完了までお待ちください。</div>
  <div class="grid">
-  <div class="card">
-   <h3>01　ファイルを追加</h3>
-   <div class="drop" id="encDrop"><div class="glyph">⇧</div><strong>ファイルをドラッグ＆ドロップ</strong><div class="muted">または端末からファイルを選択（複数選択可）</div><div style="margin-top:14px"><button class="btn" id="chooseEnc">ファイルを選択</button><input id="encInput" type="file" multiple hidden></div></div>
-   <div class="row between" style="margin-top:18px"><h3 style="margin:0">アップロード済みファイル</h3><button class="btn ghost" id="clearEnc">すべて削除</button></div>
-   <div class="list" id="encList"><div class="empty">まだファイルがありません。</div></div>
-   <div class="field"><label>02　認証方式を選択</label><div class="auth-options">
-    <div class="auth-box"><h4>パスワード</h4><p>別端末でも利用できる認証方式。強力で長いパスワードを推奨。</p><input class="input" id="encPassword" type="password" autocomplete="new-password" placeholder="暗号化用パスワード"><div class="row" style="margin-top:8px"><button class="btn" id="usePassword">このパスワードを使用</button><span class="pill" id="passwordState">未選択</span></div></div>
-    <div class="auth-box"><h4>パスキー（実験的）</h4><p>WebAuthn PRF対応の認証器が必要です。HTTPSまたはlocalhostで利用してください。</p><div class="row"><button class="btn blue" id="registerPasskey">新しいパスキーを登録</button></div><div class="row" style="margin-top:8px"><button class="btn" id="usePasskey" disabled>登録済みパスキーを使用</button><span class="pill" id="passkeyState">未登録</span></div></div>
-   </div></div>
-   <button class="btn primary full" id="encryptBtn" disabled>⬡　暗号化を実行</button>
-   <div class="progress" id="encProgress"><i></i></div><div class="log" id="encLog"></div>
-   <div class="row" style="margin-top:12px"><button class="btn" id="downloadAllEnc" disabled>一括ダウンロード（.svaultpack）</button></div>
-  </div>
-  <aside class="card">
-   <h3>SECURITY STATUS</h3>
-   <div class="security">
-    <div class="security-item"><div style="color:var(--green);font-size:20px">⬡</div><div><b>AES-256-GCM</b><span>ファイル本体の認証付き暗号化</span></div><span class="pill">256 BIT</span></div>
-    <div class="security-item"><div style="color:var(--blue);font-size:20px">⌘</div><div><b>ML-KEM-768</b><span>ポスト量子鍵カプセル化</span></div><span class="pill">PQC</span></div>
-    <div class="security-item"><div style="color:var(--green);font-size:20px">◉</div><div><b>Web Crypto API</b><span>ブラウザ標準の暗号機能</span></div><span class="pill">LOCAL</span></div>
+  <div class="card work-card">
+   <div class="work-controls">
+    <h3>01　ファイルを追加</h3>
+    <div class="drop" id="encDrop"><div class="glyph">⇧</div><strong>ファイルをドラッグ＆ドロップ</strong><div class="muted">または端末からファイルを選択（複数選択可）</div><div style="margin-top:14px"><button class="btn" id="chooseEnc">ファイルを選択</button><input id="encInput" type="file" multiple hidden></div></div>
+    <div class="field"><label>02　認証方式を選択</label><div class="auth-options">
+     <div class="auth-box"><h4>パスワード</h4><p>別端末でも利用できる認証方式。強力で長いパスワードを推奨。</p><input class="input" id="encPassword" type="password" autocomplete="new-password" placeholder="暗号化用パスワード"><div class="row" style="margin-top:8px"><button class="btn" id="usePassword">このパスワードを使用</button><span class="pill" id="passwordState">未選択</span></div></div>
+     <div class="auth-box"><h4>パスキー（実験的）</h4><p>WebAuthn PRF対応の認証器が必要です。HTTPSまたはlocalhostで利用してください。</p><div class="row"><button class="btn blue" id="registerPasskey">新しいパスキーを登録</button></div><div class="row" style="margin-top:8px"><button class="btn" id="usePasskey" disabled>登録済みパスキーを使用</button><span class="pill" id="passkeyState">未登録</span></div></div>
+    </div></div>
+    <button class="btn primary full" id="encryptBtn" disabled>⬡　暗号化を実行</button>
+    <div class="progress" id="encProgress"><i></i></div><div class="log" id="encLog"></div>
    </div>
-   <p class="note">暗号化ごとにランダムなML-KEM鍵ペアとファイル鍵を生成します。ML-KEM秘密鍵は選択した認証方式で保護して暗号化ファイル内に格納されます。サーバーへのファイル送信は行いません。</p>
-   <div class="notice" style="margin-top:16px;margin-bottom:0">重要：この試作版のパスワードKDFはPBKDF2-SHA-256です。Argon2idではありません。機密性の高い本番運用前に、独立したセキュリティ監査を受けてください。</div>
+  </div>
+  <aside class="card file-panel">
+   <div class="file-panel-head"><h3>アップロード済みファイル</h3><button class="btn ghost" id="clearEnc">すべて削除</button></div>
+   <div class="file-list-scroll"><div class="list" id="encList"><div class="empty">まだファイルがありません。</div></div></div>
+   <div class="file-panel-footer"><button class="btn" id="downloadAllEnc" disabled>一括ダウンロード（.svaultpack）</button></div>
   </aside>
  </div>
 </section>
@@ -58,24 +62,27 @@ footer{margin-top:24px;color:#71839c;font-size:11px;text-align:center}
 <section id="decryptPage" class="hidden">
  <div class="hero"><div class="eyebrow">DECRYPTION DASHBOARD</div><h2>安全にファイルを復元する。</h2><p>.svault または .svaultpack を読み込み、暗号化時に使用した認証方式で復号します。</p></div>
  <div class="grid">
-  <div class="card">
-   <h3>01　暗号化済みファイルを追加</h3>
-   <div class="drop" id="decDrop"><div class="glyph">⇩</div><strong>.svault / .svaultpack を追加</strong><div class="muted">暗号化済みファイルのみ選択できます</div><div style="margin-top:14px"><button class="btn" id="chooseDec">ファイルを選択</button><input id="decInput" type="file" accept=".svault,.svaultpack" multiple hidden></div></div>
-   <div class="list" id="decList"><div class="empty">暗号化済みファイルがありません。</div></div>
-   <div class="field"><label>02　認証情報</label><div class="auth-options">
-    <div class="auth-box"><h4>パスワード</h4><input class="input" id="decPassword" type="password" autocomplete="current-password" placeholder="暗号化時のパスワード"></div>
-    <div class="auth-box"><h4>パスキー</h4><p>暗号化時に登録したパスキーを使用します。</p><button class="btn blue" id="decryptPasskey">パスキーで認証</button></div>
-   </div></div>
-   <button class="btn primary full" id="decryptBtn" disabled>◇　復号を実行</button>
-   <div class="progress" id="decProgress"><i></i></div><div class="log" id="decLog"></div>
-   <div class="row" style="margin-top:12px"><button class="btn" id="downloadAllDec" disabled>復号済みを一括ダウンロード</button></div>
-   <div class="list" id="restoredList"></div>
+  <div class="card work-card">
+   <div class="work-controls">
+    <h3>01　暗号化済みファイルを追加</h3>
+    <div class="drop" id="decDrop"><div class="glyph">⇩</div><strong>.svault / .svaultpack を追加</strong><div class="muted">暗号化済みファイルのみ追加できます</div><div style="margin-top:14px"><button class="btn" id="chooseDec">ファイルを選択</button><input id="decInput" type="file" accept="*/*" multiple hidden></div></div>
+    <div class="note">スマートフォンで拡張子フィルターが対応しない場合に備え、ファイル選択画面では全ファイルを表示します。追加時に .svault / .svaultpack の拡張子をアプリ側で検証します。</div>
+    <div class="field"><label>02　認証情報</label><div class="auth-options">
+     <div class="auth-box"><h4>パスワード</h4><input class="input" id="decPassword" type="password" autocomplete="current-password" placeholder="暗号化時のパスワード"></div>
+     <div class="auth-box"><h4>パスキー</h4><p>暗号化時に登録したパスキーを使用します。</p><button class="btn blue" id="decryptPasskey">パスキーで認証</button></div>
+    </div></div>
+    <button class="btn primary full" id="decryptBtn" disabled>◇　復号を実行</button>
+    <div class="progress" id="decProgress"><i></i></div><div class="log" id="decLog"></div>
+   </div>
   </div>
-  <aside class="card"><h3>復号について</h3><div class="security">
-   <div class="security-item"><div style="color:var(--green)">01</div><div><b>ファイル形式を検証</b><span>ヘッダー、バージョン、サイズを確認します。</span></div></div>
-   <div class="security-item"><div style="color:var(--green)">02</div><div><b>認証・鍵の復元</b><span>パスワードまたは対応するパスキーを利用します。</span></div></div>
-   <div class="security-item"><div style="color:var(--green)">03</div><div><b>認証付き復号</b><span>改ざん・認証失敗時は復元ファイルを出力しません。</span></div></div>
-  </div><p class="note">一括ファイルは独自コンテナ形式です。ZIPではありません。復号後は元のファイル名・拡張子で個別に保存できます。</p></aside>
+  <aside class="card file-panel">
+   <div class="file-panel-head"><h3>暗号化済みファイル</h3><span class="pill">SVault / SVaultPack</span></div>
+   <div class="file-list-scroll"><div class="list" id="decList"><div class="empty">暗号化済みファイルがありません。</div></div></div>
+   <div class="file-panel-footer">
+    <button class="btn" id="downloadAllDec" disabled>復号済みを一括ダウンロード</button>
+    <div style="margin-top:12px"><h3 style="margin:0 0 8px">復号済みファイル</h3><div class="file-list-scroll" style="max-height:240px"><div class="list" id="restoredList"></div></div></div>
+   </div>
+  </aside>
  </div>
 </section>
 <footer>SECURE VAULT · CLIENT-SIDE PROCESSING · AES-256-GCM + ML-KEM-768<br>パスキーはWebAuthn PRF対応環境でのみ使用可能です。</footer>
